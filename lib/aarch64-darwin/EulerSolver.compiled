@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="/opt/homebrew/bin/fpc" Date="1621030933"/>
+  <Params Value="-MObjFPC -Scghi -O1 -gw2 -godwarfsets -gl -k-weak_framework -kAppKit -k-weak_framework -kUserNotifications -l -vewnhibq -Fi/Users/s3nik/Desktop/pascal-lazarus-euler/lib/aarch64-darwin -Fu/Users/s3nik/Desktop/pascal-lazarus-euler/ -Fu/Users/s3nik/.gemini/tmp/pascal-lazarus-euler/lazarus_src/lcl/units/aarch64-darwin/cocoa -Fu/Users/s3nik/.gemini/tmp/pascal-lazarus-euler/lazarus_src/lcl/units/aarch64-darwin -Fu/Users/s3nik/.gemini/tmp/pascal-lazarus-euler/lazarus_src/components/freetype/lib/aarch64-darwin -Fu/Users/s3nik/.gemini/tmp/pascal-lazarus-euler/lazarus_src/components/lazutils/lib/aarch64-darwin -Fu/Users/s3nik/.gemini/tmp/pascal-lazarus-euler/lazarus_src/packager/units/aarch64-darwin -FU/Users/s3nik/Desktop/pascal-lazarus-euler/lib/aarch64-darwin/ -FE/Users/s3nik/Desktop/pascal-lazarus-euler/ -o/Users/s3nik/Desktop/pascal-lazarus-euler/EulerSolver -dLCL -dLCLcocoa -k-ld_classic EulerSolver.lpr"/>
+</CONFIG>

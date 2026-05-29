@@ -1,0 +1,85 @@
+object MainForm: TMainForm
+  Left = 350
+  Height = 600
+  Top = 250
+  Width = 800
+  Caption = 'Euler Solver Tool & SDF Graphics'
+  ClientHeight = 600
+  ClientWidth = 800
+  OnCreate = FormCreate
+  Position = poScreenCenter
+  LCLVersion = '2.2.0.4'
+  object lblProblem: TLabel
+    Left = 16
+    Height = 15
+    Top = 16
+    Width = 86
+    Caption = 'Select Problem:'
+  end
+  object cbProblem: TComboBox
+    Left = 112
+    Height = 23
+    Top = 12
+    Width = 200
+    ItemHeight = 15
+    Style = csDropDownList
+    OnChange = cbProblemChange
+    TabOrder = 0
+  end
+  object lblLimit: TLabel
+    Left = 328
+    Height = 15
+    Top = 16
+    Width = 51
+    Caption = 'Limit (N):'
+  end
+  object edtLimit: TEdit
+    Left = 392
+    Height = 23
+    Top = 12
+    Width = 120
+    TabOrder = 1
+    Text = '1000'
+  end
+  object btnCalculate: TButton
+    Left = 528
+    Height = 25
+    Top = 10
+    Width = 136
+    Caption = 'Calculate'
+    OnClick = btnCalculateClick
+    TabOrder = 2
+  end
+  object memoDescription: TMemo
+    Left = 16
+    Height = 64
+    Top = 48
+    Width = 768
+    ReadOnly = True
+    Color = clInfoBk
+    ScrollBars = ssVertical
+    TabOrder = 3
+  end
+  object memoResult: TMemo
+    Left = 16
+    Height = 64
+    Top = 120
+    Width = 768
+    ReadOnly = True
+    ScrollBars = ssVertical
+    TabOrder = 4
+  end
+  object pbSDF: TPaintBox
+    Left = 16
+    Height = 390
+    Top = 192
+    Width = 768
+    OnPaint = pbSDFPaint
+  end
+  object Timer1: TTimer
+    Interval = 33
+    OnTimer = Timer1Timer
+    Left = 744
+    Top = 16
+  end
+end
